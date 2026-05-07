@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Phone Call UI</title>
+
+    <!-- css -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- icons -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- black screen -->
+    <div id="black"></div>
+
+    <!-- phone -->
+    <div class="phone" id="phone">
+
+        <h2>16:08</h2>
+
+        <h1>+91 75693 19827</h1>
+
+        <div class="buttons">
+
+            <!-- speaker -->
+            <div class="box">
+                <button class="speaker">
+                    <i class="fa-solid fa-volume-high"></i>
+                </button>
+                <p>Speaker</p>
+            </div>
+
+            <!-- facetime -->
+            <div class="box">
+                <button>
+                    <i class="fa-solid fa-video"></i>
+                </button>
+                <p>FaceTime</p>
+            </div>
+
+            <!-- mute -->
+            <div class="box">
+                <button>
+                    <i class="fa-solid fa-microphone-slash"></i>
+                </button>
+                <p>Mute</p>
+            </div>
+
+            <!-- more -->
+            <div class="box">
+                <button>
+                    <i class="fa-solid fa-ellipsis"></i>
+                </button>
+                <p>More</p>
+            </div>
+
+            <!-- end -->
+            <div class="box">
+                <button class="end" onclick="endCall()">
+                    <i class="fa-solid fa-phone-slash"></i>
+                </button>
+            </div>
+
+            <!-- keypad -->
+            <div class="box">
+                <button>
+                    <i class="fa-solid fa-grip"></i>
+                </button>
+                <p>Keypad</p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script>
+
+        function endCall() {
+
+            document.getElementById("phone").style.display = "none";
+
+            document.getElementById("black").style.display = "block";
+        }
+
+    </script>
+
+</body>
+
+</html>

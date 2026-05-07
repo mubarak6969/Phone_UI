@@ -1,0 +1,108 @@
+body {
+    margin: 0;
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: black;
+
+    font-family: Arial;
+}
+
+/* phone design */
+.phone {
+    width: 350px;
+    height: 700px;
+
+    background-color: #1c1c1c;
+    color: white;
+
+    border-radius: 40px;
+
+    padding-top: 70px;
+
+    text-align: center;
+
+    box-shadow: 0px 0px 20px gray;
+
+    position: relative;
+}
+
+/* time */
+h2 {
+    color: gray;
+    font-size: 28px;
+}
+
+/* number */
+h1 {
+    font-size: 35px;
+    margin-top: 10px;
+}
+
+/* button area */
+.buttons {
+    margin-top: 100px;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 40px 10px;
+
+    padding: 20px;
+}
+
+/* each button box */
+.box {
+    text-align: center;
+}
+
+/* buttons */
+button {
+    width: 75px;
+    height: 75px;
+
+    border-radius: 50%;
+    border: none;
+
+    background-color: #3a3a3a;
+
+    color: white;
+    font-size: 28px;
+
+    cursor: pointer;
+
+    transition: 0.5s;
+}
+
+/* text */
+p {
+    font-size: 16px;
+}
+
+/* speaker hover */
+.speaker:hover {
+    background-color: white;
+    color: black;
+
+    transform: rotateY(180deg);
+}
+
+/* end button */
+.end {
+    background-color: red;
+}
+
+/* black screen */
+#black {
+    width: 100%;
+    height: 100vh;
+
+    background-color: black;
+
+    display: none;
+
+    position: absolute;
+}
